@@ -1,0 +1,11 @@
+pandas, numpy - Data loading & manipulation
+scikit-learn - Machine learning (Random Forest, preprocessing)
+flask - Web application framework
+joblib - Save and load trained model
+matplotlib, seaborn - Visualizations(optional)
+xgboost - 	Advanced model (optional)
+openpyxl - 	Read Excel files (if needed)
+
+ venu activate
+ C:\Users\hp\AppData\Local\Programs\Python\Python311\python.exe -m venv venv
+ .\venv\Scripts\activate
